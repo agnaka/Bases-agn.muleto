@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1387853_bases_0.duplicidadeGerenteBases</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>duplicidadeGerenteBases</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var duplicidadeGerenteBases = Class.create();
+duplicidadeGerenteBases.prototype = {
+    initialize: function() {},
+
+    getGerenteBases: function() {
+        
+        var gr = new GlideRecord("sys_user_has_role");
+        gr.addEncodedQuery('role=9ebc9ae183c03210a6adb955eeaad3b3^state=active');
+        gr.query();
+
+		var listaGerentes = [];
+
+        while (gr.next()) {
+			var managerGr = new GlideRecord('x_1387853_bases_0_bases')
+			managerGr.addQuery('gerente', gr.getValue('user'));
+			managerGr.query();
+
+			if (!managerGr.next()) {
+            listaGerentes.push(gr.getValue('user'));
+			}
+        }
+
+        return 'sys_idIN' + listaGerentes.join(',');
+
+    },
+    type: 'duplicidadeGerenteBases'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-18 21:20:21</sys_created_on>
+        <sys_id>f9e0b7f5834c7210a6adb955eeaad317</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name>duplicidadeGerenteBases</sys_name>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name>sys_script_include_f9e0b7f5834c7210a6adb955eeaad317</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-19 03:01:50</sys_updated_on>
+    </sys_script_include>
+</record_update>

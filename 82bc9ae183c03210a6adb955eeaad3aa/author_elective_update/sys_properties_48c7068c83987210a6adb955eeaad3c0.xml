@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="DELETE">
+        <choices/>
+        <description>Activate/Deactivate Rapid integration</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_1387853_bases_0.City_x_1387853_bases_0</name>
+        <read_roles/>
+        <suffix>City_x_1387853_bases_0</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 13:09:56</sys_created_on>
+        <sys_id>48c7068c83987210a6adb955eeaad3c0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_1387853_bases_0.City_x_1387853_bases_0</sys_name>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name>sys_properties_48c7068c83987210a6adb955eeaad3c0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:10:39</sys_updated_on>
+        <type>boolean</type>
+        <value>true</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="DELETE" query="documentkey=48c7068c83987210a6adb955eeaad3c0"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sys_properties_48c7068c83987210a6adb955eeaad3c0</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties"><sys_properties action="INSERT_OR_UPDATE"><choices/><description>Activate/Deactivate Rapid integration</description><ignore_cache>true</ignore_cache><is_private>false</is_private><name>x_1387853_bases_0.City_x_1387853_bases_0</name><read_roles/><suffix>City_x_1387853_bases_0</suffix><sys_class_name>sys_properties</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-25 13:09:56</sys_created_on><sys_id>48c7068c83987210a6adb955eeaad3c0</sys_id><sys_mod_count>1</sys_mod_count><sys_name>x_1387853_bases_0.City_x_1387853_bases_0</sys_name><sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package><sys_policy/><sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope><sys_update_name>sys_properties_48c7068c83987210a6adb955eeaad3c0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-25 13:10:39</sys_updated_on><type>boolean</type><value>true</value><write_roles/></sys_properties><sys_translated_text action="delete_multiple" query="documentkey=48c7068c83987210a6adb955eeaad3c0"/></record_update>]]></payload>
+        <payload_hash>-2051154384</payload_hash>
+        <record_name>x_1387853_bases_0.City_x_1387853_bases_0</record_name>
+        <reverted_from/>
+        <source>cebc9ae183c03210a6adb955eeaad3ad</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 13:10:39</sys_created_on>
+        <sys_id>6ae74e8c83987210a6adb955eeaad30c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19980ff4e500000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:10:39</sys_updated_on>
+        <type>System Property</type>
+        <update_guid>a6e7420c34987210fef4b129e20fba39</update_guid>
+        <update_guid_history>a6e7420c34987210fef4b129e20fba39:-2051154384,88c7068c3b9872101cc149bd95d100c3:1496477081</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 13:11:40</sys_created_on>
+        <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
+        <sys_id>4d696b0180254c9aa6ae06d0c8fffd84</sys_id>
+        <sys_metadata>48c7068c83987210a6adb955eeaad3c0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1387853_bases_0.City_x_1387853_bases_0</sys_name>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_scope_delete display_value="">1c9f24761a204fc2a22530348e590fe1</sys_scope_delete>
+        <sys_update_name>sys_properties_48c7068c83987210a6adb955eeaad3c0</sys_update_name>
+        <sys_update_version display_value="sys_properties_48c7068c83987210a6adb955eeaad3c0">6ae74e8c83987210a6adb955eeaad30c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:11:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

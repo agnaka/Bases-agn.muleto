@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="DELETE">
+        <choices/>
+        <description/>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_1387853_bases_0.endpoint</name>
+        <read_roles/>
+        <suffix>endpoint</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 13:14:57</sys_created_on>
+        <sys_id>f9b8068c83987210a6adb955eeaad391</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1387853_bases_0.endpoint</sys_name>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name>sys_properties_f9b8068c83987210a6adb955eeaad391</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:14:57</sys_updated_on>
+        <type>string</type>
+        <value>https://cities-data-lookup-apiverve.p.rapidapi.com/v1/citieslookup</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="DELETE" query="documentkey=f9b8068c83987210a6adb955eeaad391"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</application>
+        <file_path/>
+        <instance_id>b5c4b5ccff896254c80bf8e4fc4fd9b7</instance_id>
+        <instance_name>dev330130</instance_name>
+        <name>sys_properties_f9b8068c83987210a6adb955eeaad391</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties"><sys_properties action="INSERT_OR_UPDATE"><choices/><description/><ignore_cache>true</ignore_cache><is_private>false</is_private><name>x_1387853_bases_0.endpoint</name><read_roles/><suffix>endpoint</suffix><sys_class_name>sys_properties</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-25 13:14:57</sys_created_on><sys_id>f9b8068c83987210a6adb955eeaad391</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1387853_bases_0.endpoint</sys_name><sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package><sys_policy/><sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope><sys_update_name>sys_properties_f9b8068c83987210a6adb955eeaad391</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-25 13:14:57</sys_updated_on><type>string</type><value>https://cities-data-lookup-apiverve.p.rapidapi.com/v1/citieslookup</value><write_roles/></sys_properties><sys_translated_text action="delete_multiple" query="documentkey=f9b8068c83987210a6adb955eeaad391"/></record_update>]]></payload>
+        <payload_hash>758089422</payload_hash>
+        <record_name>x_1387853_bases_0.endpoint</record_name>
+        <reverted_from/>
+        <source>cebc9ae183c03210a6adb955eeaad3ad</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 13:14:57</sys_created_on>
+        <sys_id>29e8020083d87210a6adb955eeaad3f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19981033ec00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:14:57</sys_updated_on>
+        <type>System Property</type>
+        <update_guid>2de8020055d87210339a84f02a999cf7</update_guid>
+        <update_guid_history>2de8020055d87210339a84f02a999cf7:758089422</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 13:15:19</sys_created_on>
+        <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
+        <sys_id>38c72d36de8a4bc4ba20d4978c675a90</sys_id>
+        <sys_metadata>f9b8068c83987210a6adb955eeaad391</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1387853_bases_0.endpoint</sys_name>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_scope_delete display_value="">1c9f24761a204fc2a22530348e590fe1</sys_scope_delete>
+        <sys_update_name>sys_properties_f9b8068c83987210a6adb955eeaad391</sys_update_name>
+        <sys_update_version display_value="sys_properties_f9b8068c83987210a6adb955eeaad391">29e8020083d87210a6adb955eeaad3f8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:15:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

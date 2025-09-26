@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2d25eead83c03210a6adb955eeaad34d" extends="task" label="Registro na Base" max_length="40" name="x_1387853_bases_0_registro_na_base" type="collection">
+        <element label="Cargo" max_length="32" name="cargo" reference="x_1387853_bases_0_cargo" type="reference"/>
+        <element label="Base" max_length="32" name="base" reference="x_1387853_bases_0_bases" reference_qual="javascript: new baseDisponivel().getCapMax();" type="reference" use_reference_qualifier="advanced"/>
+        <element label="Reprovado por" max_length="1000" name="reprovado_por" type="string"/>
+    </element>
+</database>

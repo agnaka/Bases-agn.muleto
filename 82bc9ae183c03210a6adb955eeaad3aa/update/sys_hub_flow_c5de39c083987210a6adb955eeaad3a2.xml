@@ -1,0 +1,1100 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=24969000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from>084899ff83803210a6adb955eeaad37d</copied_from>
+        <copied_from_name>Yahoo Weather Integration </copied_from_name>
+        <description>Popula a população da cidade onde a base é localizada</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>copy_of_yahoo_weather_integration</internal_name>
+        <label_cache>[{"name":"b896b8ef-0dcd-47a2-8136-69f414088381.base_dados.root_array.root_array_object.population","label":"5 - City API Integration➛Base Dados➛root_array➛root_array_object➛population","reference":"","reference_display":"population","type":"string","base_type":"string","usedInstances":{"f484e78f-f655-4ee0-b1d1-23870284055c":["populacao"]},"attributes":{}},{"name":"flow_variable.active","label":"Flow Variables➛Active","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","choices":[],"usedInstances":{"33bf65e3-74d5-49f8-afb7-ff32d5e63ecd":["condition"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"800121a2-9f9d-4226-aabb-048cfff730de"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Bases Record","reference":"x_1387853_bases_0_bases","reference_display":"Bases","type":"reference","base_type":"reference","usedInstances":{"6ca8b78b-c7eb-48b0-8966-a73df37e0f10":["record"],"99d2f621-e935-4fc4-8226-6f273219a5af":["record"],"f484e78f-f655-4ee0-b1d1-23870284055c":["record"],"5cf19566-753e-4f00-9c7f-9976dc2c89f3":["record"]},"attributes":{}},{"name":"Created_1.current.cidade","label":"Trigger - Record Created➛Bases Record➛Cidade","reference":"","reference_display":"Cidade","type":"string","base_type":"string","parent_table_name":"x_1387853_bases_0_bases","column_name":"cidade","usedInstances":{"25a7d125-6f0a-4526-9110-b7033cb86529":["location"],"43922cfb-d0b9-4596-a249-ab95ab6e777e":["location"],"741b601c-7cc0-420a-9842-94f17cd56105":["location"],"b896b8ef-0dcd-47a2-8136-69f414088381":["cidade"]}},{"name":"Created_1.current.estado","label":"Trigger - Record Created➛Bases Record➛Estado","reference":"","reference_display":"Estado","type":"string","base_type":"string","parent_table_name":"x_1387853_bases_0_bases","column_name":"estado","usedInstances":{"25a7d125-6f0a-4526-9110-b7033cb86529":["region"],"43922cfb-d0b9-4596-a249-ab95ab6e777e":["region"],"741b601c-7cc0-420a-9842-94f17cd56105":["region"]}},{"name":"25a7d125-6f0a-4526-9110-b7033cb86529.__action_status__.code","label":"5 - Yahoo Weather Integration➛Action Status➛Code","reference":"","reference_display":"Code","type":"integer","base_type":"integer","usedInstances":{"750c987a-5e56-453e-8b8d-059aab58f316":["condition"]},"attributes":{}},{"name":"flow_variable.current_try","label":"Flow Variables➛Current Try","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"d3f15595-21e8-4de3-b655-71cdfd940597":["condition"],"beb60271-b5f3-42eb-9e65-c3fb0fa5319f":["condition"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"87d0d89e-9738-4b54-9f7d-52cfa02c7821"}},{"name":"flow_variable.retry_count","label":"Flow Variables➛Retry Count","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"d3f15595-21e8-4de3-b655-71cdfd940597":["condition"],"beb60271-b5f3-42eb-9e65-c3fb0fa5319f":["condition"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"71c26c8d-b3ea-4a3a-bd71-3fe2571dc387"}},{"name":"flow_variable.retry_timeout","label":"Flow Variables➛Retry TimeOut","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"7834b5f6-acf2-4b13-a709-4987eea431b6":["seconds"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"15a8732e-649a-4581-9b94-6c629d7f08ae"}},{"name":"7834b5f6-acf2-4b13-a709-4987eea431b6.duration","label":"9 - Convert Seconds into Duration➛Duration","reference_display":"Duration","type":"glide_duration","base_type":"glide_duration","usedInstances":{"181c13ac-bc7c-46c0-9782-4414b91d5e44":["timer_duration"]},"attributes":{"uiType":"glide_duration","uiTypeLabel":"Duration","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"4729606e-a61c-4c02-b958-0a6f413957fa"}},{"name":"25a7d125-6f0a-4526-9110-b7033cb86529.base_data.current_observation.condition.temperature","label":"5 - Yahoo Weather Integration➛Base Data➛current_observation➛condition➛temperature","reference":"","reference_display":"temperature","type":"string","base_type":"string","usedInstances":{"f484e78f-f655-4ee0-b1d1-23870284055c":["temperatura"]},"attributes":{}},{"name":"25a7d125-6f0a-4526-9110-b7033cb86529.base_data.location.lat","label":"5 - Yahoo Weather Integration➛Base Data➛location➛lat","reference":"","reference_display":"lat","type":"string","base_type":"string","usedInstances":{"f484e78f-f655-4ee0-b1d1-23870284055c":["latitude"]},"attributes":{}},{"name":"25a7d125-6f0a-4526-9110-b7033cb86529.base_data.location.long","label":"5 - Yahoo Weather Integration➛Base Data➛location➛long","reference":"","reference_display":"long","type":"string","base_type":"string","usedInstances":{"f484e78f-f655-4ee0-b1d1-23870284055c":["longitude"]},"attributes":{}},{"name":"flow_variable.integration_success","label":"Flow Variables➛Integration Success","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","usedInstances":{"1d032161-41b3-46fd-b4d0-4a13ccd4ce43":["condition"]},"attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"a1c9e2d6-cb03-4ed4-8fed-f54060a2e2fd"}},{"name":"flow_variable.integration_error_message","label":"Flow Variables➛Integration Error Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"5cf19566-753e-4f00-9c7f-9976dc2c89f3":["integration_error_message"],"31fe177a-1044-42d5-8195-7059e25d5fb8":["integration_error_message-2"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"3068fcd6-e81d-4088-8352-81476418dc1a"}},{"name":"b896b8ef-0dcd-47a2-8136-69f414088381.__action_status__.code","label":"5 - City API Integration➛Action Status➛Code","reference":"","reference_display":"Code","type":"integer","base_type":"integer","usedInstances":{"750c987a-5e56-453e-8b8d-059aab58f316":["condition"]},"attributes":{}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>City API Integration</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c5de39c083987210a6adb955eeaad3a2</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>City API Integration</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name>sys_hub_flow_c5de39c083987210a6adb955eeaad3a2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=c5de39c083987210a6adb955eeaad3a2"/>
+    <sys_variable_value action="delete_multiple" query="document_key=c5de39c083987210a6adb955eeaad3a2"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=c5de39c083987210a6adb955eeaad3a2"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=c5de39c083987210a6adb955eeaad3a2^sys_idNOT IN0dde39c083987210a6adb955eeaad3a4"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>c5de39c083987210a6adb955eeaad3a2</id>
+        <name>Copy of Yahoo Weather Integration </name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>0dde39c083987210a6adb955eeaad3a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:58</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=0dde39c083987210a6adb955eeaad3a4"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=c5de39c083987210a6adb955eeaad3a2^sys_idNOT IN91de39c083987210a6adb955eeaad3da,d5de39c083987210a6adb955eeaad3d6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</model>
+        <model_id>c5de39c083987210a6adb955eeaad3a2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_c5de39c083987210a6adb955eeaad3a2</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>91de39c083987210a6adb955eeaad3da</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:26:07</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=91de39c083987210a6adb955eeaad3da"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</model>
+        <model_id>c5de39c083987210a6adb955eeaad3a2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_c5de39c083987210a6adb955eeaad3a2</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>d5de39c083987210a6adb955eeaad3d6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:26:07</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d5de39c083987210a6adb955eeaad3d6"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=c5de39c083987210a6adb955eeaad3a2"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c5de39c083987210a6adb955eeaad3a2"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=c5de39c083987210a6adb955eeaad3a2^sys_idNOT IN11de39c083987210a6adb955eeaad3fb"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>11de39c083987210a6adb955eeaad3fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPXSAFdLFjO2+7SRYNsN2gjrd9CLICJZI2UZp0JUqJu8i/d6ibZV0cO1a2zksCkdTM4dGZM6Tvf5gc+YSbF+YM+ZyYZyYTioQC8dl6RWBY6WFPoKWeWyKBkZLh2rxQYUzOTBrK5YwsVxwpWEwRj2BQhpiE5oV9ZiaIx+RuHd1giATvp2HymGY+Dc9Pnu2OR+Oh6/koIpFnZf9hBWYRxF7/mS/8lA8HC8ZxSIR5cf9wZq5QCHGVzvmjNsV04oAGaOIQK3Bt13EsyxkPbP/c9W0Hu4hYFgSsk1ADqlq42OySPCkiMMElAQ2aQoLwreDrcsUCWM4oWaKniP0L0ceWXkcJYA9INlc+ejkP2XCwkCwgtyvFpMhGMpzZpOTxUnzN8GsGCUUxVwWDMBJHEI+sNGQNIkdE7xbycVok/MxEurt8kssA8fIJKRUyP1bwKYBwyjhQ72XcRDIOU/TT68vb6ZX318fZ5W/XU296fTeb3lzOrq/M53Rf3j+xjpghzLF42Xaey8/+mRGuP6CQKeNRELKV+hgolhRiez7bCPhSCsxSThoiDoqpaFvExd53qdiyOnUcVDIWWv5+/UdTt9ngYao9P0cIE9ShWp9WVFvdeQs01UJCdXe79JuP7CPggWX9TxLOvei1Cl5KTPjVJpwJk/M5aJqJVaw0W49IqMhT0kMYexUe9VLA9JKks709v6jgMBbwgld+j6aOU9pK/r6wCODeQw0W3KQhYZ5+yUNOY2FI+HDwxwjiEKhRRuFq9GaJ5jmj9I5wEqiKCOi3qPr0O4siJuYV1GXSlINGzjIdiMkotpTljo5M/tBnETdJT2pk1or54Eq2bUp9Qh1rpOvYtlyf2tbIGiKKXcsKnEolN8F0olQ1SbxJRR9Wz1EqRr6H9OoU5+CtajXsJaNkW4MFCVoiuW1c9gPN7gmao6HV7M89yP9KWWbDV9vq3LW1njs/wgmCN/C+NrinA1IuH8F6X+F+Pgr+nocyFrhuRzqmwYSxWWH8kvP3oUcnpDIkuwFsrzglD9zQXggXiXUP7udS25+QAbHA9FzwO384mfgBcigdnY+IY9fcbwOjFdu7cL0X1Ja0ybXLAVuFk7Tp7QDvOwJgwwcPBni8A+bCbPW/bO59ON3jgggPoIYe117WMLw5Z5gUc/1WeyN1sqnvYyuejifB0B6NghHcWqDi6YD4yB44QzQZnbvjYa3iG1B2wVQtzPyUu0y0jlIgHW7wLZs6rav5W8o2IkrpdnR4lxZwjk3fQVmSSqfUn8VITUWGxlcpfr3ZrDPuCDTA9ELbV7veB4X+sMbbwvClWjTOC5D6E4xvpdbnzA5WTu5KVRNJsr3Xo69UZDAeTqjbbjF00mYxGzDdME/+eLFnhSSdtdZ2zthX8Elr3XQeDF4h4ZpMqieGHUeavkixeyfFeTtS3KOPUUUtdt4jXwP2HbWw9FxxTB/TOYknadW8r6QBEwYkMRg18l8SCTb8taEWBCjlcF6GhIbOfqxrV7tIE0qp4J8LJDuBN7oZDBv5Aer0GlVNCv3egAkeoeHQ7TgPT+o34DZAL+A9+bZ1cFUkbUW2s3cdFrces7V7VSS7rYg9+1Kvu25vTsfturU9vbTr4xvPrvt7C4oTbSkP/wG2wO8dPR8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=c5de39c083987210a6adb955eeaad3a2^sys_idNOT IN91de39c083987210a6adb955eeaad3fa,99de39c083987210a6adb955eeaad3f9,f7205e4883d87210a6adb955eeaad3fa"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <generation_source/>
+        <order>12</order>
+        <parent_ui_id>0d36f1fb-d6ef-484e-83c0-c90166f70c40</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>91de39c083987210a6adb955eeaad3fa</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:48:36</sys_updated_on>
+        <ui_id>f484e78f-f655-4ee0-b1d1-23870284055c</ui_id>
+        <values>H4sIAAAAAAAA/+1VUU/bMBD+KyjPbRQ3paR9Y0NIexhIbOKFIetiX8CTE2eOU+iq/vedE6cUxliF0KZJy0tyZ/u77zt/jq/WkZLRIpqiTNiczUTK0nSSJJNsyvJZmrOJTAGRRaOoghJppkVhrKR4Cbr1ifX6vUVwKDmLRWstVm6zoXGpmlrD6jJMo4y4VVrSeLS4uh5FNVhCdGijxfrJkFvVyDXkqGnhiRFtSaAHH04IY1+2w+qLge5T+r4GxTKgc+WTNOT5sGQU4b3DSiKVK0A3OIpKqCQ4Y1fRwtmWEqRanld6tZ1xqyrXKy3hvlHfCX+a+HkFkjQRurANeejQ0ByjBJ7XTpmqzzjI9dA5o9uyOusl+N5iAa12O71tG8LD2lP2JHqGxadbc3cx1DtVVacusNVGgN5G4JxVeeuw8duBGrumlFDXqrrhtTVL1S0mKmV8oymIC23uqGajbqoYhOcdU4MgPqX8SZe+BKu8iI8EQ4s3nXj+rfV1exmBMO80d4J5t1E0tRFW1e6YgJcYaG5Gwa754UsGEPOH/d7BfLDsPWdpdpQdpjyHBhue9O+fTfsupF/n3M++9sFZX3tf3o8W/0JH8O6jXLDu4ZtZN/tL1g2M/jHv/s6xyeTFX9bOTncmbXbcWpu61SDAfGmTJJXrdZ7NZ3mGxTiRQo6nRzAZZyydjWfzYsqmSZalGYu9o7kEaZrYGuM4WAurnU9u8q8oXNyj+w4899f+o7VfecqwJMYOD3rOo737PQCcKtSyeWYDhmMWCvBlKLC9Jd7srLFZ0j3/L4s3vCyufwAVfwM93QgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Convert Seconds into Duration">ee58a0d883566a50a6adb955eeaad3ac</action_type>
+        <action_type_parent display_value="Convert Seconds into Duration">525520d083566a50a6adb955eeaad348</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>ee58a0d883566a50a6adb955eeaad3ac</compiled_snapshot>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>beb60271-b5f3-42eb-9e65-c3fb0fa5319f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>99de39c083987210a6adb955eeaad3f9</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:46:47</sys_updated_on>
+        <ui_id>7834b5f6-acf2-4b13-a709-4987eea431b6</ui_id>
+        <values>H4sIAAAAAAAA/41SXWvjMBD8L3p2TD6q1M5b4SgU7q7Q3vWlFLO21olAllRZSusL+e+3shVT2pc+anZ2d2ZWzycmBdsxBF7AUhTFhm+3wJewBVGXnCMCiA20LGMaOiRmj43RoifgCCpE5HRqlXmrjuAk1Apzh94NlZcdmuDPZ2IK2VsFw1NqIKQ5SCUcarZ7fsmYBUfDPTq2O30q+cFipaBGRY132uOeWNm3RV86H2fVX2zEDQTIebZxIipZZQzfPWqBtKsF1WPGOtACvHED23kXCHAI4l6rYWYcaM5ksYP3Xv6j0VfLyGuRPDXJ/vysUjSXVIxs8N56afSE+JhoKhoVOv17kh9DxRaC8h9CDT3NQxslRxFJUft4MG8Pl4W3Uo/uUlGZBtT8Au+drIPHPh4iyD+fo5mgn1/OgQo72ll1YK3U+8o6c5TjHpLd5XtFj3z8JQJ7udc5NNFjTmFCfkv4jxF+Sl/oF41J+/5q+RrwLp57DTWsy9VmsQJRLq5Kfr0oxFos1mWNHHlb81XBzmO41WuItqaYUiDVlCkR+sZJ629IwhGT9/PLf6jbd4AKAwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="City API Integration">6f5f0e0883d87210a6adb955eeaad313</action_type>
+        <action_type_parent display_value="City API Integration">9dd288c483107210a6adb955eeaad3f3</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>d3f15595-21e8-4de3-b655-71cdfd940597</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 13:46:47</sys_created_on>
+        <sys_id>f7205e4883d87210a6adb955eeaad3fa</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:48:35</sys_updated_on>
+        <ui_id>b896b8ef-0dcd-47a2-8136-69f414088381</ui_id>
+        <values>H4sIAAAAAAAA/41Ry07DMBD8F5/bKCFpG3pDICQkoBKvC0LRxt60lhzbOHZLqfrvrJukh5447nh2dmb8eWBSsCWb57MmxbQsc1EurrIU5iDq69kMEUDk2YJNmIYWicmlAIE0b0GFCBwOtw7Bo6iyhAfnUPukJx2PRBOyswr2H/9j841UgkC2/PyaMAuOjnp0bHm4ePJ7i5WCGhWJvnon9ZrW/5tlXLwdw1yGi/I0d6OwcSK6yCYMfzxqgXSoAdXhhLWgBXjj9mzpXSCA8omVVvszYyO1JzEWuT+d/CXlMk3TyGyQEnHsX89jNZTWw3xjJMeV9dLoHvFQq2GHGxVa/dzbj3VjA0H5sW5CQkd6aKPpaGPw1LxuzO5lPHgv9Snf8KgMB3WewFMLdfDYxW8I8u2imx55vPwLVNjSxaoFawmprDNbebpCpttkrWhIGmV25K6Ta50AjwkTKhOSe8LvTvAHOBnjPpEMLcdz71p+B3yIf00BsmJW8GmT1+W0uJrDFHi9mBaYlwue8nlTFOx4qrb6DjFUX9JQR9U3SoSOO2n9DVnY4pD8+PUHJcKTNB4DAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=c5de39c083987210a6adb955eeaad3a2"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=c5de39c083987210a6adb955eeaad3a2^sys_idNOT IN11de39c083987210a6adb955eeaad3f3,19de39c083987210a6adb955eeaad3e4,51de39c083987210a6adb955eeaad3e5,59de39c083987210a6adb955eeaad3f3,5dde39c083987210a6adb955eeaad3e1,91de39c083987210a6adb955eeaad3f4,99de39c083987210a6adb955eeaad3e3,9dde39c083987210a6adb955eeaad3f5,d9de39c083987210a6adb955eeaad3f4"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fed856f383083210a6adb955eeaad35d</block>
+        <comment>Se a integração falha</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>d3f15595-21e8-4de3-b655-71cdfd940597</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>11de39c083987210a6adb955eeaad3f3</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <ui_id>750c987a-5e56-453e-8b8d-059aab58f316</ui_id>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8FVdnW6Ak25V9C1oEKNA2QBPk0gbEilzZRGlRJSk7ruGv6aEfkh/LUpITo3GQosixN3P2MTOrXe8i0/i68e7KnDmnFlU0/3ozjFQVMPq9iypYYTSPhKmk8spUvAWG0Rp0EwKXOICBqjwuLNz9vvtlBiXoJVCGVK7WsL1+MVEslZYWe+4aLDF4tNF890fIb2vkGgrUoZ+3qlpQuZL0KhmUyUwkIkunWcpYmo+TYpoVSSozQMgo71D47mBl8LFFhs96DHyEuwOTsTLIStgwwluPlUSiJhcOh9EKKgne2O0DYhHkRaUfgSW5p3ZRSL516if1TieTkFgieRTYBR+evJ9gB4ulUQIv6iCwQzwUuq8RRjer6nPnI8weS2i0P8yekMZRP6yD6KCil1ReLs3my4HwXFWtwT6ojQD98AJPYygajy58GNS4okZ8BXVNw+G1NWvVFpOWVbzQ9IhLbTZEGvYqBhGExzQjiM8Jf9/C12BVcPGJ2lBxJ7MApwRvd5DaeUsW9u1Y+I8mCOoM9lZ4Nw1KcMKq2p8Rzxp71fvh0wU+2t3drshn0yLHcsSkkKPxW0hHeZJNR9NZOU7GLM+zPIk578Rz58E3jvNYGIn7/ZtvDWOZZE93/fUav8ZtzGBSThI2OX0b4+mp2zhxFc8fRPrCQYRP+Jf3wBj7fxDHB6Ec7xa799aS//M93ITl7xhctzcShXIk5CpgHw7/+yGwpQVQ4hjaGPs9WHjE9vcyPReCQQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d05fceb783c43210a6adb955eeaad357</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>33bf65e3-74d5-49f8-afb7-ff32d5e63ecd</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>19de39c083987210a6adb955eeaad3e4</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <ui_id>69773b85-7b38-4994-bbb7-ca48f6894e2f</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fed856f383083210a6adb955eeaad35a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following until">eaeb040687210300e6c2c88fc0e3ec89</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>51de39c083987210a6adb955eeaad3e5</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <ui_id>d3f15595-21e8-4de3-b655-71cdfd940597</ui_id>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8FYFnQZCtOg58C1IEKNA2QBPk0gYCTa5sohSp8mFHNfTv3dXDCZIYfSDH+mTO7s7OkGMfmI2hicHf2gvv1caw1df7lClDGH4/MMNrYCsmrJEqKGvKHkjZjutIhRtIlAmwcdxIm0DCgzIbFRPukwAm4HHHPfZL5RvN27u/HBNbpaWDUVfDHW4P4Njq8KwU2gZKzdegiT04pMNxJfG0lnwu1vm7ZZEXsyLPz2ZzMV8WFX7O+HKRY980eDnZTD72SHrSP+1D3E+brJMka5bnKYMH9CABd1dce0hZjS55sK49Ig64vDb6EdjidSAfo+YHr34i+XyxoMYK0KSAoXg8luOFDrDYWiXguiGFAxL4Wo8zwupYm8+DEXoKqHjUYXoKRKJHPmhINKkYJVU3W7v/Mi28UqZ3OBa1FVwfTzzgPaxjAE8vAxpqJCpr3jR4O2Xj7E71w6ilzjYaD1ml7R6XUugyLkh4hnfEsyvE3/fwHXeKXHxCGhzuevflj0h7Bx+j4nIwjQ1eONWEC6TbwSiuS1+G+El+D4deyG7clYnoHFEG13bdt5jnBTxvcYDFUthoQte9jPYbML5F6uVyVpxXp1J/Ll5L/St5Px31+e+iHlz806TnxPU/6lPU8Ql9OWR59NYv/+efwD3lfdjgh+BIEMqjkFvCPkx/91RoMQFKPIX21n0nC49Y9wu3ZeXlOAYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e9fce6bf83483210a6adb955eeaad3a5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <flow_variables_assigned>current_try</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>750c987a-5e56-453e-8b8d-059aab58f316</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>59de39c083987210a6adb955eeaad3f3</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <ui_id>31fe177a-1044-42d5-8195-7059e25d5fb8</ui_id>
+        <values>H4sIAAAAAAAA/+1V247aMBD9FeTXQhRuJaFPq1YrIbVdqaX7Uq2iiT0Bq46ddWxYivj3jnMBtN32C3jLHI9nzjmeUY7MeFd5V6/NXV3LjWbLn09DJnXA6PvINJTIlox7a1G7zNkDG7IdKB9Q+hSyrhQcHi8I30olKLktVYGlCg4tWx5fHblDhZmCHBVdXGmHG8qi5oLCsRA4TXmcTNNkMRnH8B5Ens7niABimseU19/82FIbrBtqb/INnQiU5x7GisAoHjJ8cagFUs8CVI1DVoIW4Azd6xGLIB60ugBbKtRqLeGllr+p9iwOeQVSU975cA6zzqPeHiM5PlROGt0iDnLVe2eUL/XXVkNwFwvwyl2562uqh1XgHEh0jIrvW7P/1je8l7qR1x0qw0GdI3DOytw7rMOLeLl+7U0Lff7rXVBhGSwtoaqk3mSVNTvZ9CHaZbRRFESFMnviF0YpAh40RuQmRPeEf2rgR7AyCP5CZbp+P7R89rgK754sRCySFEfpYpqMZvl8NkqLhRjNJ7yAeMIXyWTMTo252bMPslqbOkOy1lNKqLmVlbsjCjuS56zHHmsG8Wo8KPxfMrVy3upBIbJGSaNwBza6qjF4Nxh/YKfT6SnsRquvXZ9mmP81lrc1uq3RbY3eXiOBXNakex1Ervr/UTg40GxKfg3tjf0V6l2w0x+VbdAE2QYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">184ec67783c43210a6adb955eeaad3f4</block>
+        <comment>Define as variáveis para as tentativas de integração</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <flow_variables_assigned>active,retry_count,current_try,retry_timeout</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>5dde39c083987210a6adb955eeaad3e1</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <ui_id>fa46a450-d8b5-4f28-9afb-866140cdf234</ui_id>
+        <values>H4sIAAAAAAAA/+1Z227UMBD9lSpPVNosuWw2SXlCRZUqAUWw8EJRNLEnW4tsHByn7VLtvzNOsvelD1WLKOQtHl/mzPEcjUe5s2Sty1pXE/m6qsS0sE6+fhtYojA2+r6zCpihdWIB0+IarYF1DXltDA59c1GVOcy/dKYM8sosYVci5wq7s0pQdIRGZZ3c7UzpeYlJDinmtHuianx51h0hOFnigKMfMyfy4yj0XAfGwNM4CBABuJ/6tG65+fUS3i5c44LGqZQ5QkEGqbiB4gwsvNVYcCRPDfCBNYOCg5ZqvrIoBH5R5GvDlSg0HWeZxbeV+ElnjxyzLkOKimE7txomHUOtmV1JwfCi1EIWrUVDmnd7mMzrWfG+hW+4xQzqXO9y25nfHGa+rsglliYsg7MDnX26kjcfl5jORNEw0E3mkkG+GoHWSqS1xsrcVi0mu/S1preH7gxznJHbZAZlKYppUip5LRpXFNxsOM1pMMxyeUMQTaoNzSXJYkicw/CM7G8a8xdQwtDyjo6hzcbl50L8qPHc5ETkOK7ngmfHWcztkeeNbYA0tZ1RxLIsC32Ho7VoriD5UZvIWjI7TpKWeVpQMSVK3eXNiaZAljYTeZc/9HXfOvKia1UcTavhFPUHJQmwnr+4tG4T14/CKPCTFCqsEmd4KvQ8oeTBqQITddJ6uLQGRw31x68uC2uxWAxWiqOz1TxhsqabXMtuX3UPFty5QdMw3KiN3as2gA21fTTQjk47aAfxdroTKx/PVHdPKKo1N9uiWt/LH1FU6DJvzCJupz6CPQIf7JSHru1n6AWhyxll8iMoajM9nlBWG26MtvzjV9uqYrVSBjWt2lCVuy8r97F05fJ7q5izoavTFtzRpAF3EHGvq+eiqyjkDo9itOPQj+xRGoyoZoXcDjyWgeOxMPLcB+iqiX2vTGgxQ3rJPU2h+EQ0F9NlPkfuvXUC9+rEhLBd1HuVYg25y+lq6ebRU5oeDc89qVfkbOf06mr+SEq7AUSh76E9HsVUKoLIteM0HtljNvZiHmZOBI/x+NrOj4cWi/2q0J1o6kJwbMrCNyOXNuC22WkS/EAX0Tc9fdPTNz1P2fTsKK9vfv4G/f37j7T/pPnZUVffBPX6+jeaoINlo2+G+maob4a2isdvSsWhjogjExUtmZjQz5c/gszEnFJWsE3TjVTfDY9r2+IXlh3AkFIaAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">3ed856f383083210a6adb955eeaad35e</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>750c987a-5e56-453e-8b8d-059aab58f316</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>91de39c083987210a6adb955eeaad3f4</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <ui_id>beb60271-b5f3-42eb-9e65-c3fb0fa5319f</ui_id>
+        <values>H4sIAAAAAAAA/+1V22obMRD9lWWfF7OX2DR+Cy2BQtvQJuSlDcusNGuLaqWtLnZcsx/U7+iPdbQXxyQOLSGPBWOsM5qZc0Zz8D7W3rXe2Rt9Ya1YqXj59S6JhQoY/d7HChqMlzHTigsntCp7IIk3IH0IfPagnODAMaKPQ+XAiQ3Y6PevqEGlTaR9JFYeZARRQYlc2FbC7val+WwtJDc4Mm3BEB+HJl7uH4XcrsVSQoWS2lw7I9SK0gWnU51CnZ2zjBX5osjTNH9zllWLospyXgBCaDMlvp2ERx96JHl2IqEf4XbqpA0PtLI0ifGehHGk1jVIi0ncgOLgtNkdEIPAr5R8ANZCOSoXh8v3Vvyk2vl8Hi7WSBoZDsHDsRwHO8BsrQXDqzYQHBAHlRxzmJa+UZ8GHeFJsAYv3fQkhHhL9bANpAOLkVJ9vdbbL1PDS6F6gWNQagbycAJHY6i8QxseBiXSW7qygbal4ZSt0RvRJxOXZraSdJjVUm+padjCGbBAfEYzgtkl4e96+BaMCCo+UhlKHmhWYAUr+42lcs6QhK4fS/nDB0KDwFFKOUyDLlhmROsuqM8GR9Zd8nTdjzZ9v+8ZbkYSM+aNCSWd2XXdN5+mBeu/+eOLBulKybRXruueOuDV6r6GM85hXs+zdH7aGWeLU8444Ynn7ZD/xQ7hAf/RDWma/rfDsR2ELYe1HrX1zV/shruw+kMHO+wNRyYsEbkJ2PvpPyIEdrQAgh1DW22+BwkPWPcHTDOtVm0GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">dc5fceb783c43210a6adb955eeaad355</block>
+        <comment>Se a integração não está ativa, finaliza o Flow</comment>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>99de39c083987210a6adb955eeaad3e3</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <ui_id>33bf65e3-74d5-49f8-afb7-ff32d5e63ecd</ui_id>
+        <values>H4sIAAAAAAAA/+2UXWvbMBSG/0rRtTH+aMKam1E2CoVthbX0ZivmWDpOxGTJk+SkWch/35Flp2FNaRm73F30nq/3HD9kx0zvu967O3PpnFxqtvj2kDCpg0a/d0xDi2zBuNFCeml0NQgJW4PqQ+Bae1xaCKEz6c6Ae7nG95QgpOsUbO9fy+MrqYTFcXIHlvp7tGyx+yPktx1WCmpU1O7WW6mXVC4FvZoMmvyC57ws5mWRZcW787yel3VeiBIQSsqbCj9Mi5x9GpTkxQ3DPNLdNMlYEWzlWcLw0aMWSKMbUA4T1oIW4I3dHhSLIG60ehJWUntqx0Lyo5O/qHcxm4XEBmlHjjF4eFbjAaPMV0ZyvOmCwah4qNVYw43qW/0l7hFOjw30yk+nJ6V31A+7YDq4GC01tyuz+ToNvJJ6WHAMKsNBHV7g6Qx179GFD4MKW2pUtdB1dJyqs2Yth2Ly0qZLRY+0UWZDQwNVafjcRqd0I0ivSP84yPdgZdjiM7Wh4mizBid5NRBI7bylFfbDWaqffTAUFxxXqeI1KMFxKzt/OWA1ut4nz/E9Ine3GxyuRxNpRHK//95nWSmGDs8xflvRv2D6AmbNLM9mp5k+n59i+gTNL4NcvAJyOP0bOc6y7D/IxyBLV0Ugx90iGH/L8UOANk5wkRuBXDoyche06+nfOgS2BIDkx9LG2B9hhSdt/xvcw4Rq9wUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">95ff923f83083210a6adb955eeaad349</block>
+        <comment/>
+        <connected_to>750c987a-5e56-453e-8b8d-059aab58f316</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>d3f15595-21e8-4de3-b655-71cdfd940597</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>9dde39c083987210a6adb955eeaad3f5</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <ui_id>0d36f1fb-d6ef-484e-83c0-c90166f70c40</ui_id>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5dff923f83083210a6adb955eeaad347</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id>beb60271-b5f3-42eb-9e65-c3fb0fa5319f</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>d9de39c083987210a6adb955eeaad3f4</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:18</sys_updated_on>
+        <ui_id>181c13ac-bc7c-46c0-9782-4414b91d5e44</ui_id>
+        <values>H4sIAAAAAAAA/+1YS3PbOAz+KxqdHa+op+1bp2lneuh2p/Hk0uloKAqyOaUlLUUl9Xr835ekKFmxZefl9H1KBFDAB+IDBHhjF7Uoa1HNi1dVRRe5Pfv0eWTTXMnk/xs7xyuwZ3ZacyxokcdiXYI9sm8wq5UcvpaMEiri9oDUpbQqGV5fmyNvzBGrd4QsKUs5GHcl5tKLAG7PNnsq5S5mOAEmLb1eFpQo7zSVT/408oIJ8iPP8ZDnOEmIIAz9KEyyEEeTQJ5rX7w0nq15g/5IUPrPTCIwbgqeKkzIcUYyUAF5CtJxhlkFI3uF8xSLgq87CQecfsjZTrCkuZD2bHX4a0X/k8Z9R53LQAZIoNF1j7G5uEbcoGiS0MYxdJWnMmECcLajnY2PwKT6BoZscKMbsIH6Nv4BTiAXeDFopey0A3bcrcxqChmumXh9vhDRGUJ0zxSip0Js0veh1KqZ7Sl64YSZnJOC1av874aGdnch16eqqjlyeX9x1ZVEBaWiq+KfIWN2tSxuP7Zce0tzjdUoWUEw656wEJwmtVCp2djAYCUNxStcljRfxCUvbqh+WYaxGi+YfBhnrLiVTlULGWOigIxldeDxWym/1OJrzKm6gPfSjHx5q4kf/1srv80VGMSxvjB1oCKcluIVUfky4FSKTPX2ciDoCnisu1Ys3YJ67mXrsCc9uQVdSut/zRvzugslGUpDFKIk8kJXdiHPJyGBcAqAEJ66Tq8L9SilAVsasKUAWwbxg0MzrUpfvpbHRvECPUvbekzT6lj/KNL/LMyVia/ihpomNu38DIxucr1L/stQ+F0uYNHEoQg8cTzPc6Yk8KKOwGkKkGVRglxAgwTeUXUAs+Em7fz84eTPzsmBT+BmE008Pwmy8AKTzL3wE+Rd4MiZXvjTSQSAfQ8l4bh9c7s9pLBjXQEp8rR6ejve4dJkhgz5ATk2EyYwMBPuU7kX6t0mezgvfMe58A+dn0PngyEwLqRblbUewXEmNJQ90rbic6wwKcE+coIjdHXDHl3nemLg+5Ot1QP+8BCPLDreD7PotJe8n4uhhSaBrOD9b2Un6HaD0yvHPc7Qo5y5zx7+O94NDvytdq+OBa9/xDJuEZJ1fGoB6x0z1NyR7r6av7vEP7kBfOO1AWVukB6t/Mg7UfmH68IDYrpvX/B/gW/ZM2tg+JMz+u1qoyJLSGv2QpXQZaathCwJAjm0HamE0L07sskEWGIJVlYwebPqqQf3WBjm3njPtaF9cEbae+5d2pNV3gcxVAJXO/XvMNY9dXz7rJjYWKoaSqVAaCUdzpXsXftrtVKsJQko6YtuC/5FQd3Jtv8DsI1UtfcWAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=c5de39c083987210a6adb955eeaad3a2^sys_idNOT IN51de39c083987210a6adb955eeaad3ff,55de39c083987210a6adb955eeaad3ff,59de39c083987210a6adb955eeaad3ff,5dde39c083987210a6adb955eeaad3fe,d1de39c083987210a6adb955eeaad3ff,d5de39c083987210a6adb955eeaad3fe,d5de39c083987210a6adb955eeaad3ff,d9de39c083987210a6adb955eeaad3ff,ddde39c083987210a6adb955eeaad3fe"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c5de39c083987210a6adb955eeaad3a2</attached_to>
+        <extra_info/>
+        <order>2</order>
+        <prescription/>
+        <source_ui_id>63c252b5-7b8d-4661-947d-33a21db1a616</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>51de39c083987210a6adb955eeaad3ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <transform_compositions>[{"id":"1c07dd02c303201027d44077d840dd07","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"0.55","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="multiply">28c65502c303201027d44077d840dddd</transform_definition_id>
+        <ui_id>0008df27-7966-432a-8495-00cbdbefd335</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c5de39c083987210a6adb955eeaad3a2</attached_to>
+        <extra_info/>
+        <order>2</order>
+        <prescription/>
+        <source_ui_id>7670b352-158a-4b97-b0fd-077f7bb9be86</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>55de39c083987210a6adb955eeaad3ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <transform_compositions>[{"id":"1c07dd02c303201027d44077d840dd07","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"5","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="multiply">28c65502c303201027d44077d840dddd</transform_definition_id>
+        <ui_id>5bbdfc9d-a844-408e-97f7-4c8732915029</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c5de39c083987210a6adb955eeaad3a2</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>7670b352-158a-4b97-b0fd-077f7bb9be86</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>59de39c083987210a6adb955eeaad3ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <transform_compositions>[{"id":"fbd73006c303201027d44077d840dd2b","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"32","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="subtract">eeb68171c303201027d44077d840dd57</transform_definition_id>
+        <ui_id>ec1eecee-193f-4e9e-b390-94df3dded8c1</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c5de39c083987210a6adb955eeaad3a2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{25a7d125-6f0a-4526-9110-b7033cb86529.base_data.current_observation.condition.temperature}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>5dde39c083987210a6adb955eeaad3fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>63c252b5-7b8d-4661-947d-33a21db1a616</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c5de39c083987210a6adb955eeaad3a2</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{25a7d125-6f0a-4526-9110-b7033cb86529.base_data.current_observation.condition.temperature}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>d1de39c083987210a6adb955eeaad3ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>7670b352-158a-4b97-b0fd-077f7bb9be86</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c5de39c083987210a6adb955eeaad3a2</attached_to>
+        <extra_info/>
+        <order>1</order>
+        <prescription/>
+        <source_ui_id>63c252b5-7b8d-4661-947d-33a21db1a616</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>d5de39c083987210a6adb955eeaad3fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <transform_compositions>[{"id":"fbd73006c303201027d44077d840dd2b","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"32","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="subtract">eeb68171c303201027d44077d840dd57</transform_definition_id>
+        <ui_id>1dd71681-1ad7-4bc9-a995-d0306541c749</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c5de39c083987210a6adb955eeaad3a2</attached_to>
+        <extra_info/>
+        <order>4</order>
+        <prescription/>
+        <source_ui_id>7670b352-158a-4b97-b0fd-077f7bb9be86</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>d5de39c083987210a6adb955eeaad3ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <transform_compositions>[{"id":"d8c6172e0f7130106d1a3a3485767e40","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number_of_digits","label":"Number of Digits","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="to_fixed">6fe5dbea0f7130106d1a3a3485767e87</transform_definition_id>
+        <ui_id>404417d1-2324-4538-82d7-a214f9deb86f</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c5de39c083987210a6adb955eeaad3a2</attached_to>
+        <extra_info/>
+        <order>3</order>
+        <prescription/>
+        <source_ui_id>7670b352-158a-4b97-b0fd-077f7bb9be86</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>d9de39c083987210a6adb955eeaad3ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <transform_compositions>[{"id":"ec7a7362c303201027d44077d840dd87","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number","label":"Number","order":0,"attributes":{},"value":"9","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="divide">295abf22c303201027d44077d840dd54</transform_definition_id>
+        <ui_id>25429ced-5d64-4a74-8970-2f9354367de7</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>c5de39c083987210a6adb955eeaad3a2</attached_to>
+        <extra_info/>
+        <order>3</order>
+        <prescription/>
+        <source_ui_id>63c252b5-7b8d-4661-947d-33a21db1a616</source_ui_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:59</sys_created_on>
+        <sys_id>ddde39c083987210a6adb955eeaad3fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:59</sys_updated_on>
+        <transform_compositions>[{"id":"d8c6172e0f7130106d1a3a3485767e40","transformType":null,"transformDefinition":null,"order":0,"parameters":[{"id":null,"name":"number_of_digits","label":"Number of Digits","order":0,"attributes":{},"value":"1","type":"int","defaultValue":"","typeLabel":null,"mandatory":true,"choices":[]}]}]</transform_compositions>
+        <transform_definition_id display_value="to_fixed">6fe5dbea0f7130106d1a3a3485767e87</transform_definition_id>
+        <ui_id>aebd0780-9493-4447-be38-4787d654cb88</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=c5de39c083987210a6adb955eeaad3a2^sys_idNOT IN1dde39c083987210a6adb955eeaad3b0,81de39c083987210a6adb955eeaad3ae,95de39c083987210a6adb955eeaad3b3,c5de39c083987210a6adb955eeaad3aa"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=87d0d89e-9738-4b54-9f7d-52cfa02c7821</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current_try</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Current Try</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</model>
+        <model_id>c5de39c083987210a6adb955eeaad3a2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_c5de39c083987210a6adb955eeaad3a2</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>1dde39c083987210a6adb955eeaad3b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=15a8732e-649a-4581-9b94-6c629d7f08ae</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>retry_timeout</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Retry TimeOut</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</model>
+        <model_id>c5de39c083987210a6adb955eeaad3a2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_c5de39c083987210a6adb955eeaad3a2</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>81de39c083987210a6adb955eeaad3ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=800121a2-9f9d-4226-aabb-048cfff730de</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>false</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>active</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Active</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</model>
+        <model_id>c5de39c083987210a6adb955eeaad3a2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_c5de39c083987210a6adb955eeaad3a2</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>95de39c083987210a6adb955eeaad3b3</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:56:35</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=71c26c8d-b3ea-4a3a-bd71-3fe2571dc387</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>retry_count</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Retry Count</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="City API Integration">c5de39c083987210a6adb955eeaad3a2</model>
+        <model_id>c5de39c083987210a6adb955eeaad3a2</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_c5de39c083987210a6adb955eeaad3a2</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>c5de39c083987210a6adb955eeaad3aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_c5de39c083987210a6adb955eeaad3a2</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>11de39c083987210a6adb955eeaad3dc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_c5de39c083987210a6adb955eeaad3a2</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 12:30:58</sys_created_on>
+        <sys_id>d5de39c083987210a6adb955eeaad3d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 12:30:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_c5de39c083987210a6adb955eeaad3a2"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_c5de39c083987210a6adb955eeaad3a2"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=c5de39c083987210a6adb955eeaad3a2"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=c5de39c083987210a6adb955eeaad3a2"/>
+</record_update>

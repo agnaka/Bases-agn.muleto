@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="358d9a2583c03210a6adb955eeaad3c9" label="Bases" max_length="40" name="x_1387853_bases_0_bases" type="collection">
+        <element label="Capacidade" max_length="40" name="capacidade" type="integer"/>
+        <element label="Gerente" max_length="32" name="gerente" reference="sys_user" reference_qual="javascript: new duplicidadeGerenteBases().getGerenteBases();" type="reference" use_reference_qualifier="advanced"/>
+        <element label="Temperatura" max_length="255" name="temperatura" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Integration error message" max_length="40" name="integration_error_message" type="string"/>
+        <element label="Latitude" max_length="255" name="latitude" type="string"/>
+        <element display="true" label="Nome" max_length="100" name="nome" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Pais" max_length="40" name="pais" type="string"/>
+        <element label="Estado" max_length="255" name="estado" type="string"/>
+        <element label="Cidade" max_length="100" name="cidade" type="string"/>
+        <element label="Longitude" max_length="255" name="longitude" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Integration State" max_length="40" name="integration_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Integrating" value="2"/>
+                <element inactive_on_update="false" label="Integrating Success" value="3"/>
+                <element inactive_on_update="false" label="Integrating Failure" value="4"/>
+                <element inactive_on_update="false" label="Startting" value="1"/>
+            </choice>
+        </element>
+        <element default="0" label="Ocupação" max_length="40" name="ocupacao" type="integer"/>
+        <element label="População" max_length="100" name="populacao" type="string"/>
+    </element>
+</database>

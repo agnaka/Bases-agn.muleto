@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="48c2aee983c03210a6adb955eeaad36f" label="Cargo" max_length="40" name="x_1387853_bases_0_cargo" type="collection">
+        <element label="Descrição" max_length="400" name="descricao" type="string"/>
+        <element display="true" label="Cargo" mandatory="true" max_length="255" name="cargo" type="string"/>
+    </element>
+</database>

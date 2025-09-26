@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_1387853_bases_0.City_integration_content_type</name>
+        <read_roles/>
+        <suffix>City_integration_content_type</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 13:18:42</sys_created_on>
+        <sys_id>d4c94e8c83987210a6adb955eeaad321</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1387853_bases_0.City_integration_content_type</sys_name>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name>sys_properties_d4c94e8c83987210a6adb955eeaad321</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 13:18:42</sys_updated_on>
+        <type>string</type>
+        <value>application/json</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=d4c94e8c83987210a6adb955eeaad321"/>
+</record_update>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>true</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1387853_bases_0_registro_na_base</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Descontar vaga ao Deletar Registro</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+
+    var baseSysId = previous.base;
+    var menssagemUsuario = '';
+    // 1. **VERIFICAÇÃO DE ESTADO:**
+    // Se o registro deletado JÁ ESTAVA 'Reprovado', a vaga já foi descontada ou nunca foi computada.
+    // Usamos 'previous' para checar o estado antes da deleção.
+
+    if (previous.state == '4' || previous.state == 'Reprovado') {
+        gs.info('BR Desconto Vaga: Registro ' + previous.sys_id + ' JÁ ESTAVA REPROVADO. Nenhuma ação de desconto necessária.');
+        menssagemUsuario = ("O registro foi deletado. A vaga já havia sido descontada ou não foi contabilizada (estado: Reprovado).");
+
+        gs.addErrorMessage(menssagemUsuario);
+        action.setRedirectURL('x_1387853_registros_0_registros_list.do');
+		return;
+    }
+
+    // Se chegou aqui, o registro não estava reprovado, então a vaga estava ocupada e precisa ser liberada.
+
+
+    // 3. CARREGA O REGISTRO DA BASE
+    var baseGR = new GlideRecord('x_1387853_bases_0_bases'); // ***Substitua 'u_bases' pelo nome da sua tabela Bases.***
+
+    if (baseGR.get(baseSysId)) {
+
+        // 4. DECREMENTA A CONTAGEM
+        // ***Substitua 'u_vagas_ocupadas' pelo nome do seu campo de contagem na tabela Bases.***
+        var vagasAtuais = baseGR.ocupacao;
+
+        // Garante que o número não será negativo.
+        if (vagasAtuais > 0) {
+            baseGR.ocupacao = vagasAtuais - 1;
+            baseGR.update();
+            menssagemUsuario = ('SUCESSO: O registro foi deletado e a vaga foi descontada na Base ' + baseGR.nome + '.');
+        } else {
+            menssagemUsuario = ('O registro foi deletado. Contagem de vagas na Base ' + baseGR.nome + ' já é zero ou negativa. Desconto ignorado.');
+        }
+
+    } else {
+        menssagemUsuario = ('ERRO: Registro da Base com SYS_ID ' + baseSysId + ' não encontrado para atualização');
+    }
+
+    gs.addInfoMessage(menssagemUsuario);
+    action.setRedirectURL('x_1387853_registros_0_registros_list.do');
+
+})(current, previous);
+
+// (function executeRule(current, previous) {
+
+//     // A variável 'previous' armazena o registro que acabou de ser deletado.
+//     // Capturamos o sys_id da Base que estava vinculada a ele.
+//     var baseSysId = previous.base; // ***ATENÇÃO: Substitua 'u_base' pelo nome do seu campo de referência à Base.***
+
+//     // Verifica se o registro deletado tinha uma Base atribuída
+//     if (baseSysId) {
+
+//         // Pesquisa o registro da Base (exemplo: 'u_bases')
+//         var baseGR = new GlideRecord('x_1387853_bases_0_bases'); // ***ATENÇÃO: Substitua 'u_bases' pelo nome da sua tabela Bases.***
+
+//         if (baseGR.get(baseSysId)) {
+
+//             // Subtrai 1 da contagem de vagas ocupadas.
+//             // ***ATENÇÃO: Substitua 'u_vagas_ocupadas' pelo nome do seu campo de contagem na tabela Bases.***
+//             baseGR.ocupacao = baseGR.ocupacao - 1;
+
+//             // Salva a alteração na tabela Bases.
+//             baseGR.update();
+//         }
+//     }
+
+// })(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-26 16:55:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d05300ec8394f210a6adb955eeaad343</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Descontar vaga ao Deletar Registro</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Bases" source="x_1387853_bases_0">82bc9ae183c03210a6adb955eeaad3aa</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Bases">82bc9ae183c03210a6adb955eeaad3aa</sys_scope>
+        <sys_update_name>sys_script_d05300ec8394f210a6adb955eeaad343</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-26 18:07:30</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=d05300ec8394f210a6adb955eeaad343"/>
+</record_update>
